@@ -4,7 +4,7 @@ import { useState } from "react";
 import Logo from "@/components/ui/Logo";
 import { ChevronDown, X, Menu } from "lucide-react";
 
-type NavChild = { href: string; label: string; description?: string };
+type NavChild = { href: string; label: string; description?: string; external?: boolean };
 type NavLink  = { href?: string; label: string; children?: NavChild[] };
 
 const navLinks: NavLink[] = [
@@ -12,12 +12,18 @@ const navLinks: NavLink[] = [
     {
         label: "About",
         children: [
-            { href: "/admissions", label: "Admissions",  description: "Join the Expedite program" },
-            { href: "/impact",     label: "Impact",      description: "See what we have achieved"  },
+            { href: "/about",      label: "About Us",   description: "Our mission and story"       },
+            { href: "/admissions", label: "Admissions", description: "Join the Expedite program"   },
+            // { href: "/impact",     label: "Impact",     description: "See what we have achieved"   },
         ],
     },
-    { href: "/jobs", label: "Browse Jobs" },
-    { href: "/contact", label: "Contact" },
+    {
+        label: "Contact",
+        children: [
+            { href: "https://www.instagram.com/expedite.exp/",        label: "Instagram", description: "@expedite.exp",        external: true },
+            { href: "https://www.linkedin.com/company/expedite-exp/", label: "LinkedIn",  description: "Expedite on LinkedIn", external: true },
+        ],
+    },
 ];
 
 function ChevronDownIcon({ open }: { open?: boolean }) {
@@ -64,19 +70,37 @@ export default function Header() {
                                     <ul className="absolute left-0 top-full mt-2 min-w-[220px] bg-white rounded-xl shadow-xl border border-gray-100 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 pointer-events-none group-hover:pointer-events-auto transition-all duration-200 ease-out z-50 overflow-hidden">
                                         {link.children.map((child) => (
                                             <li key={child.href}>
-                                                <Link
-                                                    href={child.href}
-                                                    className="flex flex-col px-4 py-3 hover:bg-orange-50 border-b border-gray-50 last:border-b-0 transition-colors duration-150 group/item"
-                                                >
-                                                    <span className="text-sm font-semibold text-gray-800 group-hover/item:text-orange-600 transition-colors">
-                                                        {child.label}
-                                                    </span>
-                                                    {child.description && (
-                                                        <span className="text-xs text-gray-400 mt-0.5">
-                                                            {child.description}
+                                                {child.external ? (
+                                                    <a
+                                                        href={child.href}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="flex flex-col px-4 py-3 hover:bg-orange-50 border-b border-gray-50 last:border-b-0 transition-colors duration-150 group/item"
+                                                    >
+                                                        <span className="text-sm font-semibold text-gray-800 group-hover/item:text-orange-600 transition-colors">
+                                                            {child.label}
                                                         </span>
-                                                    )}
-                                                </Link>
+                                                        {child.description && (
+                                                            <span className="text-xs text-gray-400 mt-0.5">
+                                                                {child.description}
+                                                            </span>
+                                                        )}
+                                                    </a>
+                                                ) : (
+                                                    <Link
+                                                        href={child.href}
+                                                        className="flex flex-col px-4 py-3 hover:bg-orange-50 border-b border-gray-50 last:border-b-0 transition-colors duration-150 group/item"
+                                                    >
+                                                        <span className="text-sm font-semibold text-gray-800 group-hover/item:text-orange-600 transition-colors">
+                                                            {child.label}
+                                                        </span>
+                                                        {child.description && (
+                                                            <span className="text-xs text-gray-400 mt-0.5">
+                                                                {child.description}
+                                                            </span>
+                                                        )}
+                                                    </Link>
+                                                )}
                                             </li>
                                         ))}
                                     </ul>
@@ -136,13 +160,25 @@ export default function Header() {
                                                 <ul className="mt-1 ml-4 border-l-2 border-gray-200 pl-3 flex flex-col gap-1">
                                                     {link.children.map((child) => (
                                                         <li key={child.href}>
-                                                            <Link
-                                                                href={child.href}
-                                                                onClick={() => { setMobileMenuOpen(false); setOpenMobileMenu(null); }}
-                                                                className="block text-gray-500 text-sm font-medium px-3 py-2 rounded-md hover:bg-gray-50 hover:text-gray-900 transition-colors duration-150"
-                                                            >
-                                                                {child.label}
-                                                            </Link>
+                                                            {child.external ? (
+                                                                <a
+                                                                    href={child.href}
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    onClick={() => { setMobileMenuOpen(false); setOpenMobileMenu(null); }}
+                                                                    className="block text-gray-500 text-sm font-medium px-3 py-2 rounded-md hover:bg-gray-50 hover:text-gray-900 transition-colors duration-150"
+                                                                >
+                                                                    {child.label}
+                                                                </a>
+                                                            ) : (
+                                                                <Link
+                                                                    href={child.href}
+                                                                    onClick={() => { setMobileMenuOpen(false); setOpenMobileMenu(null); }}
+                                                                    className="block text-gray-500 text-sm font-medium px-3 py-2 rounded-md hover:bg-gray-50 hover:text-gray-900 transition-colors duration-150"
+                                                                >
+                                                                    {child.label}
+                                                                </Link>
+                                                            )}
                                                         </li>
                                                     ))}
                                                 </ul>

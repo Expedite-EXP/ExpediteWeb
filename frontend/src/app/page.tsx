@@ -15,10 +15,10 @@ export default function Home() {
             <main>
                 <HeroSection />
                 <PartnersSection />
-                <StatsSection />
+                {/* <StatsSection /> */}
                 <FeaturesSection />
-                <JobPreviewSection />
-                <TestimonialsSection />
+                {/* <JobPreviewSection /> */}
+                {/* <TestimonialsSection /> */}
                 <RegisterCTA />
             </main>
             <Footer />

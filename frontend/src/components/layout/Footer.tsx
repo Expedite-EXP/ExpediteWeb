@@ -4,18 +4,12 @@ import Logo from "@/components/ui/Logo";
 
 const footerLinks = {
     Programs: [
-        { href: "/admissions",  label: "Apply to Expedite" },
-        { href: "/impact",      label: "Our Impact" },
-        { href: "/jobs",        label: "Browse Jobs" },
+        { href: "/admissions", label: "Apply to Expedite" },
+        { href: "/impact",     label: "Our Impact" },
     ],
     Company: [
-        { href: "/about",   label: "About Us" },
-        { href: "/contact", label: "Contact" },
-        { href: "/blog",    label: "Blog" },
-    ],
-    Legal: [
-        { href: "/privacy", label: "Privacy Policy" },
-        { href: "/terms",   label: "Terms of Use" },
+        { href: "/about", label: "About Us" },
+        { href: "/blog",  label: "Blog" },
     ],
 };
 
@@ -23,7 +17,7 @@ export default function Footer() {
     return (
         <footer className="bg-gray-50 border-t border-gray-200">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-gray-200">
+                <div className="grid grid-cols-2 lg:grid-cols-3 gap-10 pb-12 border-b border-gray-200">
                     <div className="col-span-2 lg:col-span-1 flex flex-col gap-5">
                         <Logo href="/" height={28} withText={true}/>
                         <p className="text-gray-500 text-sm leading-relaxed max-w-xs">

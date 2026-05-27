@@ -32,15 +32,15 @@ export default function HeroSection() {
                             <Button href="/admissions" variant="primary" size="lg">
                                 Become a Mentee
                             </Button>
-                            <Button href="/jobs" variant="ghost" size="lg">
-                                Browse Jobs →
+                            <Button href="/admissions" variant="ghost" size="lg">
+                                Grow with Us →
                             </Button>
                         </div>
 
                     </div>
 
                     <div className="hidden lg:flex flex-col gap-4">
-                        <div className="bg-gray-50 border border-gray-100 rounded-2xl p-6 flex flex-col gap-5">
+                        {/* <div className="bg-gray-50 border border-gray-100 rounded-2xl p-6 flex flex-col gap-5">
                             <div className="flex items-center justify-between">
                                 <span className="text-gray-500 text-sm font-medium">Open Positions</span>
                                 <span className="bg-emerald-100 text-emerald-600 text-xs font-semibold px-2.5 py-1 rounded-full">↑ 12% this week</span>
@@ -49,9 +49,9 @@ export default function HeroSection() {
                             <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
                                 <div className="h-full w-3/4 bg-gradient-to-r from-orange-500 to-amber-400 rounded-full" />
                             </div>
-                        </div>
+                        </div> */}
 
-                        <div className="bg-gray-50 border border-gray-100 rounded-2xl p-6 flex flex-col gap-4">
+                        {/* <div className="bg-gray-50 border border-gray-100 rounded-2xl p-6 flex flex-col gap-4">
                             <span className="text-gray-500 text-sm font-semibold">Recent Placements</span>
                             {[
                                 { name: "Sarah W.", role: "Business Analyst", company: "Unilever", color: "bg-blue-500" },
@@ -71,9 +71,9 @@ export default function HeroSection() {
                                     </span>
                                 </div>
                             ))}
-                        </div>
+                        </div> */}
 
-                        <div className="grid grid-cols-3 gap-3">
+                        {/* <div className="grid grid-cols-3 gap-3">
                             {[
                                 { value: "2K+",  label: "Placed" },
                                 { value: "120+", label: "Partners" },
@@ -84,7 +84,7 @@ export default function HeroSection() {
                                     <p className="text-gray-400 text-xs mt-1">{s.label}</p>
                                 </div>
                             ))}
-                        </div>
+                        </div> */}
                     </div>
 
                 </div>

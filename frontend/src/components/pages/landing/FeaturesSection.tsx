@@ -1,43 +1,43 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Zap, GraduationCap, Building2, BarChart3, Globe, Handshake, TrendingUp } from "lucide-react";
+import { Zap, GraduationCap, Building2, BookOpen, Globe, Handshake, TrendingUp } from "lucide-react";
 
 const features = [
     {
         icon: Zap,
         title: "Accelerated Matching",
-        description: "Our matching engine connects early college students with relevant roles at top companies in hours, not weeks.",
+        description: "A free bridge between early college students and corporate needs — connecting student talent with the right opportunities faster.",
         color: "bg-orange-500/10 text-orange-500",
     },
     {
         icon: GraduationCap,
         title: "Admissions Program",
-        description: "Join a selective cohort of early college students. Get mentorship from professionals at Google, Unilever, and more.",
+        description: "Join a selective cohort through our \"Level Up Your EXP\" program — open to grades 11–12 and university students in semesters 1–6.",
         color: "bg-blue-500/10 text-blue-500",
     },
     {
         icon: Building2,
         title: "Multinational Partners",
-        description: "120+ partner companies including Bank BRI, P&G, SIEMENS, GoTo Financial, and other industry leaders.",
+        description: "We connect students directly with co-founders and professional networks across leading multinational companies.",
         color: "bg-emerald-500/10 text-emerald-500",
     },
     {
-        icon: BarChart3,
-        title: "Career Analytics",
-        description: "Track application status, gain salary insights, and see market demand for your skill set — all in one place.",
+        icon: BookOpen,
+        title: "Career Bootcamp",
+        description: "A 2-week virtual \"Stand Out\" bootcamp covering career readiness, personal branding, and professional development.",
         color: "bg-purple-500/10 text-purple-500",
     },
     {
         icon: Globe,
-        title: "Global Significance",
-        description: "Based in Indonesia with multinational relevance — roles available across Jakarta, Bandung, and remote-first positions.",
+        title: "CV & Portfolio Review",
+        description: "Get hands-on feedback from recruiters and professionals to build a CV and portfolio that truly stands out.",
         color: "bg-amber-500/10 text-amber-500",
     },
     {
         icon: Handshake,
         title: "1-on-1 Mentorship",
-        description: "Get paired with experienced professionals who will guide your career journey and help you grow faster.",
+        description: "Exclusive mentoring sessions with a plethora of professionals from diverse fields — guiding you toward your first career milestone.",
         color: "bg-rose-500/10 text-rose-500",
     },
 ];

@@ -39,7 +39,7 @@ export default function RegisterCTA() {
                 </div>
 
                 <p className="text-white/50 text-sm">
-                    No fees to apply. Reviewed within 5 business days.
+                    No fees to apply.
                 </p>
             </div>
         </section>
